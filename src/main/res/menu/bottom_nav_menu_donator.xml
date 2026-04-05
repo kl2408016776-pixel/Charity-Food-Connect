@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/navigation_addPost"
+        android:icon="@drawable/ic_addpost"
+        android:title="Add Post" />
+
+    <item
+        android:id="@+id/navigation_chatbox"
+        android:icon="@drawable/ic_chatbox"
+        android:title="Chat Box" />
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="My Impact" />
+
+</menu>

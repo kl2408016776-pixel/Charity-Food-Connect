@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sky_blue_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Select Your Role"
+    android:textColor="@color/text_blue_dark"
+    android:textSize="18sp"
+    android:layout_marginBottom="30dp"/>
+
+<Button
+    android:id="@+id/btnDonator"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_marginBottom="15dp"
+    android:backgroundTint="@color/sky_blue_primary"
+    android:text="Donator 🍽️"
+    android:textAllCaps="false"
+    android:textColor="@color/white" />
+
+<Button
+    android:id="@+id/btnReceiver"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_marginBottom="40dp"
+    android:backgroundTint="@color/sky_blue_primary"
+    android:text="Receiver 🎁"
+    android:textAllCaps="false"
+    android:textColor="@color/white" />
+
+<ImageView
+    android:layout_width="100dp"
+    android:layout_height="100dp"
+    android:src="@drawable/food_photo"
+    android:backgroundTint="@color/black" />
+
+</LinearLayout>

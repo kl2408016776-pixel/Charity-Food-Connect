@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585183693371",
+    "project_id": "food-charity-connect",
+    "storage_bucket": "food-charity-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585183693371:android:97a5b19a0e16143d806a1e",
+        "android_client_info": {
+          "package_name": "com.example.food_charityconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4bwLQzXoCVnl_eVvIniR8kOsJihPzgi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

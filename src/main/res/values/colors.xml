@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sky_blue_bg">#D1EFFF</color>
+    <color name="sky_blue_primary">#7AD7FF</color>
+    <color name="text_blue_dark">#2C88D9</color>
+</resources>
